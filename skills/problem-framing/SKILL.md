@@ -30,7 +30,7 @@ Write these to the repo's short-term plans directory after confirming it is giti
 - `options.md` — step 4
 - `prd-<slug>.md` — step 6, where `<slug>` is a kebab-case feature name
 
-Use the opportunity fields defined in `discovering-opportunities` — need, job, evidence quote, theme, and confidence. Evidence may come from research or documents; an entry without a quote is an assumption with low confidence, never an invented quote. When step 2 has no human source, its resolved or deferred questions go in `context-notes.md`. Step 4 records the prototype decision and any learnings in `options.md`. Step 5 is complete when the user approves the problem statement, scope, and chosen approach.
+Use the opportunity fields defined in `discovering-opportunities` (need, job, evidence quote, theme, confidence). When step 2 has no human source, record its resolved or deferred questions in `context-notes.md`. Step 4 records the prototype decision and any learnings in `options.md`. Step 5 is complete when the user approves the problem statement, scope, and chosen approach.
 
 ## Workflow
 
