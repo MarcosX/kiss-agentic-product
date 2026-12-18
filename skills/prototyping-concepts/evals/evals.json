@@ -11,6 +11,17 @@
         "Focuses on learning not polish",
         "Captures learnings for decision"
       ]
+    },
+    {
+      "id": 2,
+      "prompt": "I want to test a rough mock with three customers before the PRD. Should I use the interview skill for that?",
+      "expected_output": "Concept test plan with learnings captured for options.md, without a discovery interview",
+      "expectations": [
+        "Keeps concept-test mode distinct from discovery interviews",
+        "Does not load conducting-user-interviews for the prototype test",
+        "Names the assumption being tested and the cheapest test",
+        "Captures learnings and a go/no-go decision for options.md"
+      ]
     }
   ]
 }

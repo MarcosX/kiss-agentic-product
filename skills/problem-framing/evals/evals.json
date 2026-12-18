@@ -13,6 +13,41 @@
         "PRD includes evidence, success criteria, assumptions & risks, and in/out scope",
         "Mentions handoff to writing-plans"
       ]
+    },
+    {
+      "id": 2,
+      "prompt": "I have a folder of support chat transcripts. No time to talk to anyone yet — can you work from those?",
+      "expected_output": "Opportunities synthesized from existing evidence with no interview notes",
+      "expectations": [
+        "Uses discovering-opportunities without loading conducting-user-interviews",
+        "Records evidence quotes and low-confidence assumptions without inventing quotes",
+        "Writes context-notes.md and opportunities.md before options.md",
+        "Does not write interview-notes.md because no human was interviewed",
+        "Records a prototype yes/no with reason in options.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "One assumption in my approach would sink it if wrong. Should I test it before we write the PRD?",
+      "expected_output": "Prototype gate decision with a concept test when the criteria are met",
+      "expectations": [
+        "States the three prototype criteria before deciding",
+        "Loads prototyping-concepts only when the criteria are met",
+        "Keeps the test in concept-test mode rather than a discovery interview",
+        "Records learnings and a go/no-go decision in options.md"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I only have a vague idea and no user evidence at all. Where do we start?",
+      "expected_output": "Discovery that marks assumptions instead of inventing evidence",
+      "expectations": [
+        "Does not invent evidence quotes",
+        "Marks unsupported opportunities as low-confidence assumptions",
+        "Records unresolved questions in context-notes.md",
+        "Still writes opportunities.md before options.md",
+        "Leaves scope undecided until step 5"
+      ]
     }
   ]
 }
