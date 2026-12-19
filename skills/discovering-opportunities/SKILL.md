@@ -1,6 +1,6 @@
 ---
 name: discovering-opportunities
-description: Use when identifying user needs and opportunities through JTBD-focused research before defining solutions. Stays in problem space and captures evidence.
+description: Use when identifying user needs and opportunities from interviews, support notes, or research before defining solutions. Stays in problem space and captures evidence.
 ---
 
 ## Evidence contract

@@ -20,6 +20,7 @@
       "expected_output": "Opportunities synthesized from existing evidence with no interview notes",
       "expectations": [
         "Uses discovering-opportunities without loading conducting-user-interviews",
+        "Records the chosen evidence mode in context-notes.md",
         "Records evidence quotes and low-confidence assumptions without inventing quotes",
         "Writes context-notes.md and opportunities.md before options.md",
         "Does not write interview-notes.md because no human was interviewed",
@@ -44,7 +45,7 @@
       "expectations": [
         "Does not invent evidence quotes",
         "Marks unsupported opportunities as low-confidence assumptions",
-        "Records unresolved questions in context-notes.md",
+        "Records the chosen evidence mode and unresolved questions in context-notes.md",
         "Still writes opportunities.md before options.md",
         "Leaves scope undecided until step 5"
       ]

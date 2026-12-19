@@ -14,8 +14,8 @@ Every product idea benefits from clear framing. A small feature still needs assu
 
 This skill orchestrates Discover + Define. At each step, decide which specialist applies and let the artifact show the decision:
 
-- Interviewing a human → `conducting-user-interviews` before the first question
-- Turning evidence into opportunities → `discovering-opportunities`
+- Live human interview → `conducting-user-interviews` before the first question
+- Existing artifacts or synthesized evidence → `discovering-opportunities` (no interview)
 - Testing a risky assumption → `prototyping-concepts`
 
 A step's artifact names the specialist used, or says why none applied. A prototype is a concept test, not a discovery interview; `prototyping-concepts` owns that mode.
@@ -24,7 +24,7 @@ A step's artifact names the specialist used, or says why none applied. A prototy
 
 Write these to the repo's short-term plans directory after confirming it is gitignored (for example `plans/discovery/`; add it to `.gitignore` if needed):
 
-- `context-notes.md` — step 1
+- `context-notes.md` — step 1 (and step 2 mode/questions when no human source)
 - `interview-notes.md` — step 2, only when a human is the evidence source
 - `opportunities.md` — step 3
 - `options.md` — step 4
@@ -38,7 +38,7 @@ Track these steps before starting. Each step ends with what proves it.
 
 1. **Explore context** — understand domain, users, existing solutions, and constraints. Gather context without jumping to solutions. Write `context-notes.md`. Done when it records the domain, likely users, constraints, and open questions.
 
-2. **Stress-test understanding** — clarify needs vs wants. Probe jobs, context, and pain points. Load the repo glossary `CONTEXT.md` if it exists and resolve terminology conflicts. When a human is the evidence source, load `conducting-user-interviews` before the first question. Done when `interview-notes.md` holds quotes and observations, or `context-notes.md` records why no human source was used and which questions remain open.
+2. **Stress-test understanding** — clarify needs vs wants. Probe jobs, context, and pain points. Load the repo glossary `CONTEXT.md` if it exists and resolve terminology conflicts. Pick one evidence mode and record it: live human source → load `conducting-user-interviews` before the first question; existing artifacts only → do not load the interview skill; no evidence yet → record assumptions and open questions. Done when `interview-notes.md` holds quotes and observations for a live human source, or `context-notes.md` names the chosen mode, explains why no human source was used, and lists the questions that remain open.
 
 3. **Find opportunities** — load `discovering-opportunities`. Turn evidence into jobs, needs, and themes in `opportunities.md`, using its five fields and problem-space lenses. Prefer evidence the user supplies or points to; do not fetch external material unless asked. Separate needs from solutions. Done when each opportunity has a need, job, evidence or assumption marker, theme, and confidence.
 

@@ -1,6 +1,6 @@
 ---
 name: prototyping-concepts
-description: Use when validating hypotheses about solutions. Start with cheapest way to learn (low-fi) and progress as needed, focusing on testing assumptions not polish.
+description: Use when validating a solution hypothesis with a concept test before committing to build. Start with the cheapest way to learn (low-fi) and progress as needed, focusing on learning not polish.
 ---
 
 ## Concept test vs discovery interview
