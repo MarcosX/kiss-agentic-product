@@ -1,6 +1,6 @@
 ---
 name: conducting-user-interviews
-description: Use when planning and conducting conversational discovery interviews to understand jobs, context, and pain points. Focuses on open-ended questions and synthesizing insights into themes with evidence.
+description: Use when planning and conducting a live discovery interview to understand jobs, context, and pain points. Focuses on open-ended questions and synthesizing insights into themes with evidence.
 ---
 
 ## Guardrails
