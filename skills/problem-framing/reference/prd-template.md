@@ -1,6 +1,6 @@
 # PRD Template
 
-Use when writing the PRD after user approval of the approach. Scale sections to complexity — simple projects need a sentence per section, not paragraphs.
+Use when writing the PRD after user approval of the approach. Scale sections to complexity — simple projects need a sentence per section, not paragraphs. Name the file `prd-<slug>.md`; `<slug>` is the handoff ID. Required handoff fields, named exactly: Problem Statement, Evidence (discovery evidence), Success Criteria, Prioritized Scope (In/Out), Assumptions & Risks. The next step names these same fields in `writing-plans`.
 
 ## Problem Statement
 
