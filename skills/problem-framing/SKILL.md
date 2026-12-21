@@ -28,7 +28,7 @@ Write these to a short-term plans directory, confirmed gitignored (for example `
 - `interview-notes.md` — step 2, only when a human is the evidence source
 - `opportunities.md` — step 3
 - `options.md` — step 4
-- `prd-<slug>.md` — step 6, where `<slug>` is a kebab-case feature name
+- `prd-<slug>.md` — step 6, where `<slug>` is the handoff ID (kebab-case)
 
 Use the opportunity fields defined in `discovering-opportunities` (need, job, evidence quote, theme, confidence). When step 2 has no human source, record its resolved or deferred questions in `context-notes.md`. Step 4 records the prototype decision and any learnings in `options.md`. Step 5 is complete when the user approves the problem statement, scope, and chosen approach.
 

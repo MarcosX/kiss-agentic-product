@@ -6,7 +6,7 @@ Use when writing the PRD after user approval of the approach. Scale sections to 
 
 The problem the user is facing, from their perspective.
 
-## Evidence
+## Evidence (discovery evidence)
 
 Concrete discovery evidence — observations, quotes, and their sources. One line per theme, linked to `opportunities.md`. If no human discovery evidence exists, say so and record the assumption instead.
 
