@@ -1,14 +1,14 @@
 # PRD Template
 
-Use when writing the PRD after user approval of the approach. Scale sections to complexity — simple projects need a sentence per section, not paragraphs.
+Use when writing the PRD after user approval of the approach. Scale sections to complexity — simple projects need a sentence per section, not paragraphs. Name the file `prd-<slug>.md`; `<slug>` is the handoff ID. Required handoff fields, named exactly: Problem Statement, Evidence (discovery evidence), Success Criteria, Prioritized Scope (In/Out), Assumptions & Risks. The next step names these same fields in `writing-plans`.
 
 ## Problem Statement
 
 The problem the user is facing, from their perspective.
 
-## Evidence
+## Evidence (discovery evidence)
 
-Concrete observations, quotes, and their sources. One line per theme, linked to `opportunities.md`. If no human evidence exists, say so and record the assumption instead.
+Concrete discovery evidence — observations, quotes, and their sources. One line per theme, linked to `opportunities.md`. If no human discovery evidence exists, say so and record the assumption instead.
 
 ## Solution
 
@@ -36,7 +36,7 @@ Tie each decision to the story or stories it serves, and state why the path was 
 
 ## Testing Decisions
 
-- What makes a good test (external behavior, not implementation details)
+- What makes a good test (external behavior, not implementation details); runtime evidence belongs in AC evals, not in this PRD
 - Which modules to test
 - Prior art for tests (similar test patterns in the codebase)
 - Seam-first: identify the highest seam possible for testing

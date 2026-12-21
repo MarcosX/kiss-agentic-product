@@ -36,12 +36,7 @@ Skills are the unit of process. Load skills before acting when they apply.
 ### Handoff convention (no dedicated skill)
 Product work in this framework produces artifacts consumable by kiss-agentic-development's `writing-plans`.
 
-Required elements in the PRD/handoff artifact:
-- Problem statement (user-centric)
-- Success criteria/metrics (measurable)
-- Prioritized scope (in/out)
-- Assumptions & risks
-- Evidence (themes/insights from discovery)
+Required handoff fields in the PRD, named exactly: Problem Statement, Evidence (discovery evidence), Success Criteria, Prioritized Scope (In/Out), Assumptions & Risks. The PRD file is `prd-<slug>.md`; `<slug>` is the handoff ID that `writing-plans` must quote.
 
 Process: product work → PRD following this structure → hand off to kiss-agentic-development → use `writing-plans`. No separate handoff skill.
 
